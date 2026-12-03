@@ -1,0 +1,41 @@
+Welcome to the Mastermind game!
+Response characters:
+B: correct digit in correct position
+W: correct digit in incorrect position
+_: incorrect digit
+
+Order of response characters does not necessarily match digits!
+Good Luck!
+!You got 10 attempts!
+
+Enter a 5-digit guess (q to quit): 47385
+
+On try number: 1, response: WW___
+
+Enter a 5-digit guess (q to quit): 92601
+
+On try number: 2, response: BBW__
+
+Enter a 5-digit guess (q to quit): 3453
+
+Your guess must be 5-digits long. Guess again.
+
+Enter a 5-digit guess (q to quit): 12a45
+Your guess must contain only digits. Guess again.
+
+Enter a 5-digit guess (q to quit): 16420
+
+On try number: 3, response: WW___
+
+Enter a 5-digit guess (q to quit): 36147
+
+On try number: 4, response: WWW__
+
+Enter a 5-digit guess (q to quit): 73901
+
+You won on try 5! Congratulations!
+Want to play one more time?
+Type y for yes
+Type n for no
+Answer: n
+Bye bye!

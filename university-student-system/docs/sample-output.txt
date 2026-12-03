@@ -1,0 +1,123 @@
+Welcome to the University Student Management System
+
+1) Read a student
+2) Return number of students
+3) Find student
+4) Print student details
+5) Withdraw course(s)
+6) Enter grades and calculate GPA
+7) Display students according to criteria
+8) Highest CPA
+9) Exit
+Enter choice: 1
+
+Enter student's index (0 - 99) to read information: 0
+
+Reading data for student slot 1
+Enter student's name: Maria Georgiou
+Enter student's address: 46 Makedonitissas Ave, Nicosia
+Enter student's phone number: 99123456
+Enter student's ID: U224N0182
+Enter student's major (COMP / DATA / CENG / MIS): COMP
+Enter student's degree (BSc / MSc): BSc
+Enter previously completed ECTS credits (0 for new student): 180
+Enter current CPA (0.00 - 4.00): 3.65
+
+--- Course Registration (5 standard courses) ---
+Enter course 1 code: COMP-301
+Enter ECTS credits for COMP-301: 6
+Enter course 2 code: COMP-311
+Enter ECTS credits for COMP-311: 6
+Enter course 3 code: COMP-350
+Enter ECTS credits for COMP-350: 6
+Enter course 4 code: DATA-320
+Enter ECTS credits for DATA-320: 6
+Enter course 5 code: MATH-330
+Enter ECTS credits for MATH-330: 6
+
+Student qualifies for an overload course (CPA > 3.00 or ECTS >= 204).
+Register a 6th course? (y/n): y
+Enter course 6 code: COMP-390
+Enter ECTS credits for COMP-390: 6
+Registered 6 course(s) for student Maria Georgiou.
+
+1) Read a student
+2) Return number of students
+3) Find student
+4) Print student details
+5) Withdraw course(s)
+6) Enter grades and calculate GPA
+7) Display students according to criteria
+8) Highest CPA
+9) Exit
+Enter choice: 5
+
+Enter ID of the student to withdraw course(s): U224N0182
+
+Current courses for Maria Georgiou:
+  [0] COMP-301 (6 ECTS)
+  [1] COMP-311 (6 ECTS)
+  [2] COMP-350 (6 ECTS)
+  [3] DATA-320 (6 ECTS)
+  [4] MATH-330 (6 ECTS)
+  [5] COMP-390 (6 ECTS)
+Enter index (0 - 5) of course to withdraw (-1 to stop): 4
+Withdrew course MATH-330.
+
+Current courses for Maria Georgiou:
+  [0] COMP-301 (6 ECTS)
+  [1] COMP-311 (6 ECTS)
+  [2] COMP-350 (6 ECTS)
+  [3] DATA-320 (6 ECTS)
+  [4] COMP-390 (6 ECTS)
+Enter index (0 - 4) of course to withdraw (-1 to stop): -1
+
+1) Read a student
+2) Return number of students
+3) Find student
+4) Print student details
+5) Withdraw course(s)
+6) Enter grades and calculate GPA
+7) Display students according to criteria
+8) Highest CPA
+9) Exit
+Enter choice: 6
+
+Enter ID of the student to enter grades and calculate GPA: U224N0182
+Enter letter grade (A, A-, B+, B, B-, C+, C, C-, D+, D, D-, F) for COMP-301 (6 ECTS): A
+Enter letter grade (A, A-, B+, B, B-, C+, C, C-, D+, D, D-, F) for COMP-311 (6 ECTS): A-
+Enter letter grade (A, A-, B+, B, B-, C+, C, C-, D+, D, D-, F) for COMP-350 (6 ECTS): B+
+Enter letter grade (A, A-, B+, B, B-, C+, C, C-, D+, D, D-, F) for DATA-320 (6 ECTS): A
+Enter letter grade (A, A-, B+, B, B-, C+, C, C-, D+, D, D-, F) for COMP-390 (6 ECTS): A
+
+Semester GPA: 3.80
+Updated CPA:  3.67
+Completed ECTS: 210
+
+1) Read a student
+2) Return number of students
+3) Find student
+4) Print student details
+5) Withdraw course(s)
+6) Enter grades and calculate GPA
+7) Display students according to criteria
+8) Highest CPA
+9) Exit
+Enter choice: 8
+
+Graduating student(s) (ECTS >= 180) with the highest CPA (3.67):
+  - Maria Georgiou (ID: U224N0182, Major: COMP, ECTS: 210, CPA: 3.67)
+
+1) Read a student
+2) Return number of students
+3) Find student
+4) Print student details
+5) Withdraw course(s)
+6) Enter grades and calculate GPA
+7) Display students according to criteria
+8) Highest CPA
+9) Exit
+Enter choice: 9
+
+Hope to see you again!
+Bye!
