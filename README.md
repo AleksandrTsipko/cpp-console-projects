@@ -1,4 +1,4 @@
-# 💻 Programming Principles II — C++ Projects
+# 💻 C++ Console Projects
 
 A curated collection of **interactive console applications** written in C++ during my first year of university (*Programming Principles II*). Both projects tackle practical state-management and algorithmic problems from the ground up using **procedural decomposition, composite `struct` modelling, fixed-capacity arrays, and C-string manipulation** — with zero external dependencies.
 
@@ -100,8 +100,8 @@ Each sub-project is completely self-contained: you can build both executables at
 ### Build both projects
 
 ```bash
-git clone https://github.com/AleksandrTsipko/Programming-Principles-2-Assignments.git
-cd Programming-Principles-2-Assignments
+git clone https://github.com/AleksandrTsipko/cpp-console-projects.git
+cd cpp-console-projects
 
 cmake -S . -B build
 cmake --build build --config Release
